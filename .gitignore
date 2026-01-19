@@ -1,0 +1,27 @@
+# CMake
+/build*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cbp
+
+# Qt
+.qmake.stash
+*.pro.user
+*.user
+.qtcreator/
+build/
+*.o
+*.moc
+*.ui
+moc_*.cpp
+ui_*.h
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
